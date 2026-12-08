@@ -20,7 +20,7 @@ I particularly prefer the following technology:
 - **Rust** for all the reasons annoying evangelists mention. (But again static-builds-by-default are really useful.)
 - **Godot** for games or interacting tooling. I started using Godot in 2016, building virtual submarine training simulators, moving on to utilities for physical tabletop games and small hobby games. With exceptions (e.g. Unreal and Carla for autonomous vehicles), I strongly prefer Godot among other game engines.
 
-On LLMs: 
+On LLMs: Yes, of course I use LLMs. I am fastidious and meticulous about my software, and as of 2026, LLMs are now capable of enabling one to produce better software faster with fewer mistakes than they would otherwise.
 
 On LLMs: I left my AI PhD as my optimism faded to pessimism, concern, and then horror as I saw dual-use concerns come to fruition. Before then, I was optimistic that the research would lead to a better future. Much of the recent productivity gain attributed to LLMs instead come from lower standards of quality and reliability. LLMs can be used to produce higher quality code at a higher speed, but only in the right hands! So, I am open to collaborating with people who take software engineering as a serious craft, who also retain high standards, LLMs or otherwise.
 
