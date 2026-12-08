@@ -20,7 +20,9 @@ I particularly prefer the following technology:
 - **Rust** for all the reasons annoying evangelists mention. (But again static-builds-by-default are really useful.)
 - **Godot** for games or interacting tooling. I started using Godot in 2016, building virtual submarine training simulators, moving on to utilities for physical tabletop games and small hobby games. With exceptions (e.g. Unreal and Carla for autonomous vehicles), I strongly prefer Godot among other game engines.
 
-On LLMs: I left my AI PhD as my optimism faded to pessimism, concern, and then horror as I saw dual-use concerns come to fruition. Before then, I was optimistic that the research would lead to a better future. Much of the recent productivity gain attributed to LLMs instead come from lower standards of quality and reliability. LLMs can be used to produce higher quality code at a higher speed, but only in the right hands! So, I am open to collaborating with people who take software engineering as a serious craft, who also retain high standards, LLMs or otherwise. I will never use LLMs to generate text for human consumption, and I ask you never to send me LLM-generated text.
+On LLMs: 
+
+On LLMs: I left my AI PhD as my optimism faded to pessimism, concern, and then horror as I saw dual-use concerns come to fruition. Before then, I was optimistic that the research would lead to a better future. Much of the recent productivity gain attributed to LLMs instead come from lower standards of quality and reliability. LLMs can be used to produce higher quality code at a higher speed, but only in the right hands! So, I am open to collaborating with people who take software engineering as a serious craft, who also retain high standards, LLMs or otherwise.
 
 I have a citizen-science interest in psychometrics, especially in perception of time and sound. I very much enjoy hiking. Photo header is of an August sunrise on a North Carolina beach. Please feel free to reach out and say hi :)
 
