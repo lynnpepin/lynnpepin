@@ -10,7 +10,7 @@
 
 Hi, my name is Lynn. I'm a fullstack dev and former CS PhD student, with a research interest in DLNN / AI and specifically applications in cybersecurity and connected autonomous vehicles. I believe computing for data-science and visualization has a social role [not dissimilar to cryptography](https://web.cs.ucdavis.edu/~rogaway/papers/moral-fn.pdf). My most recent stack was in PostgreSQL, C#/ASP.NET, TypeScript, and Angular, with tooling in Python, Rust, and Go.
 
-I created the [Reso graphic logic circuit language](https://github.com/resolang/reso) and the [videogame Demake86](https://opossumcarrion.itch.io/demake86), plus [a few other things](https://lynndotpy.dev/work/). I'm a lifelong "luser" (Linux user) and I am using those skills as sysadmin for a few online communities.
+I created the [Reso graphic logic circuit language](https://github.com/resolang/reso), the [videogame Demake86](https://opossumcarrion.itch.io/demake86), and the [JoeysBoard iOS keyboard](https://joeysboard.app/), plus [a few other things](https://lynndotpy.dev/work/). I'm a lifelong "luser" (Linux user) and I am using those skills as sysadmin for a few online communities.
 
 I particularly prefer the following technology:
 
